@@ -1,0 +1,37 @@
+=== BOT COMMANDER COMMANDS ===
+Type in chat: comm <word>
+Bot Comm may be busy - allow 10-20 seconds.
+
+WEAPONS (stand near the armory)
+comm shotgun / sg - Shotgun
+comm welder - Welder
+comm mines - Mines
+comm hmg - Heavy MG (adv. armory)
+comm gl - Grenade Launcher (adv. armory)
+
+ARMOUR (stand near proto lab, needs research)
+comm ha - Heavy Armour
+comm jp - Jetpack
+
+SUPPORT
+comm cat - Catalysts (needs research)
+comm scan - Scan (needs obs)
+
+BUILDINGS
+comm tf - Turret Factory
+comm turret - Turret (near a TF)
+comm armory - Armory
+comm pg - Phase Gate (needs phase tech)
+comm obs - Observatory
+comm cc - Command Chair
+
+MEDS & AMMO
+Use the normal in-game request menu,
+not chat.
+
+*** EVERYTHING COSTS TEAM RES ***
+DO NOT ABUSE THIS.
+Draining team res during real games
+will be punished.
+
+/help - Show this list again.
