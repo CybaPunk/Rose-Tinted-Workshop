@@ -120,6 +120,8 @@ These come from the original and were left alone:
 - **Claude (Anthropic's AI):** wrote the prize message fix, the `rtd` command and this README
 - **CybaPunk:** had the idea for this version and runs it on The Umbra Core
 
+Original Version Can Always Be Obtained Here https://forums.alliedmods.net/showthread.php?p=68761
+
 ## Support
 
 Provided as is, with no support.
