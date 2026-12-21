@@ -118,7 +118,8 @@ These come from the original and were left alone:
 - **White Panther and mICKE:** original plugin
 - **Depot, CheesyPeteza and Ludwig van:** credited by the original authors for their help and code
 - **Claude (Anthropic's AI):** wrote the prize message fix, the `rtd` command and this README
-- **CybaPunk:** had the idea for this version and runs it on The Umbra Core
+- **CybaPunk:** had the idea for this version and runs it on The Umbra Core For The Rose Tinted Society Gaming Community
+  
 
 Original Version Can Always Be Obtained Here https://forums.alliedmods.net/showthread.php?p=68761
 
